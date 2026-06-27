@@ -1,0 +1,25 @@
+# Dependências
+node_modules/
+
+# Logs e temporários
+logs/*
+!logs/.gitkeep
+*.log
+*.tmp
+*.cache
+
+# SO
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
+
+# Build e artefatos locais
+dist/
+build/
+
+# Testes
+coverage/

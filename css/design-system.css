@@ -1,0 +1,50 @@
+/**
+ * Precision Move — Design System v3.0
+ * Tokens e padrões visuais compartilhados.
+ */
+:root {
+    --pm-space-xs: 4px;
+    --pm-space-sm: 6px;
+    --pm-space-md: 10px;
+    --pm-space-lg: 14px;
+    --pm-space-xl: 20px;
+    --pm-font-xs: 10px;
+    --pm-font-sm: 11px;
+    --pm-font-md: 12px;
+    --pm-font-lg: 13px;
+    --pm-radius-sm: 4px;
+    --pm-radius-md: 6px;
+    --pm-radius-lg: 8px;
+    --pm-radius-pill: 20px;
+    --pm-shadow-sm: 0 1px 4px rgba(0,0,0,.25);
+    --pm-shadow-md: 0 4px 12px rgba(0,0,0,.35);
+    --pm-transition: 0.18s ease;
+    --pm-focus-ring: 0 0 0 2px rgba(45,156,219,.35);
+}
+
+.section--hidden { display: none !important; }
+
+.report-category { margin-bottom: var(--pm-space-md); }
+.report-category__title {
+    font-size: var(--pm-font-xs);
+    text-transform: uppercase;
+    letter-spacing: .06em;
+    color: var(--text-muted);
+    margin-bottom: var(--pm-space-xs);
+    padding-bottom: var(--pm-space-xs);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.fav-star { color: var(--warning); font-size: 10px; }
+
+.fav-toggle {
+    background: none;
+    border: none;
+    color: var(--warning);
+    cursor: pointer;
+    font-size: 12px;
+    padding: 0 2px;
+    vertical-align: middle;
+}
+.fav-toggle:hover { opacity: 0.85; }
+.fav-toggle:focus-visible { outline: none; box-shadow: var(--pm-focus-ring); border-radius: 2px; }
